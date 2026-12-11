@@ -23,6 +23,47 @@
 - [https://unpkg.com/open-props/open-props.figma-tokens.sync.json](https://unpkg.com/open-props/open-props.figma-tokens.sync.json) - Figma Design Tokens
 - [https://unpkg.com/open-props/open-props.style-dictionary-tokens.json](https://unpkg.com/open-props/open-props.style-dictionary-tokens.json) - Style Dictionary Tokens
 
+#### npm / Bundlers (Vite, PostCSS, Webpack, etc.)
+
+```sh
+npm install open-props
+```
+
+Import the props (and optional stylesheets) in your CSS:
+
+```css
+@import "open-props/style";
+
+/* optional */
+@import "open-props/normalize";
+@import "open-props/buttons";
+```
+
+Or import individual prop bundles:
+
+```css
+@import "open-props/colors";
+@import "open-props/shadows";
+@import "open-props/sizes";
+```
+
+You can also import Open Props from JavaScript/TypeScript:
+
+```js
+import "open-props/style";
+```
+
+#### Using the Props
+
+```css
+.card {
+  padding: var(--size-4);
+  border-radius: var(--radius-3);
+  background: var(--surface-2);
+  box-shadow: var(--shadow-2);
+}
+```
+
 #### Bookmarklet
 
 ```js
