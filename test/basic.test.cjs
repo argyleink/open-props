@@ -37,6 +37,12 @@ test('Import should have text shadows', t => {
   }
 })
 
+test('Gradient space should be blank but not falsy', async t => {
+  // an empty string gets skipped by postcss-jit-props, which breaks every gradient
+  t.truthy(OpenProps['--gradient-space'])
+  t.is(OpenProps['--gradient-space'].trim(), '')
+})
+
 test('JSON Import should have colors', async t => {
   t.is(Object.keys(OPtokens).length, 484)
   t.assert(Object.keys(OPtokens).includes('--orange-0'))
