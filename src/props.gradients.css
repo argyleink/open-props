@@ -1,5 +1,5 @@
 :where(html) {
-  --gradient-space: ;
+  --gradient-space:  ;
   --gradient-1: linear-gradient(to bottom right var(--gradient-space), #1f005c, #5b0060, #870160, #ac255e, #ca485c, #e16b5c, #f39060, #ffb56b);
   --gradient-2: linear-gradient(to bottom right var(--gradient-space), #48005c, #8300e2, #a269ff);
   --gradient-3: 
