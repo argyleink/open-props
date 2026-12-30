@@ -27,7 +27,9 @@ export default {
     'Didot, Bodoni MT, Noto Serif Display, URW Palladio L, P052, Sylfaen, serif',
   '--font-handwritten':
     'Segoe Print, Bradley Hand, Chilanka, TSCu_Comic, casual, cursive',
+  /** @deprecated Use --font-system-ui (or another specific sans-serif stack) instead */
   '--font-sans': 'var(--font-system-ui)',
+  /** @deprecated Use a specific serif stack (e.g., --font-transitional or --font-old-style) instead */
   '--font-serif': 'ui-serif, serif',
   '--font-mono': 'var(--font-monospace-code)',
 
